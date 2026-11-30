@@ -1,0 +1,46 @@
+:root {
+  --midnight: #171d2b;
+  --slate: #414b5b;
+  --charcoal: #252d38;
+  --gold: #c6a76b;
+  --cream: #f2f0e9;
+  --muted: #c4c8ce;
+  --forest: #263d35;
+  --line: rgba(242, 240, 233, 0.18);
+}
+•	{
+  Box-sizing: border-box;
+  Margin: 0;
+  Padding: 0;
+}
+Html {
+  Scroll-behavior: smooth;
+  Scroll-padding-top: 5rem;
+}
+Body {
+  Background: var(--slate);
+  Color: var(--cream);
+  Font-family: Georgia, “Times New Roman”, serif;
+  Line-height: 1.65;
+}
+Img {
+  Display: block;
+  Max-width: 100%;
+}
+A {
+  Color: inherit;
+  Text-decoration: none;
+}
+P {
+  Margin-bottom: 1rem;
+}
+H1,
+H2,
+H3 {
+  Font-weight: 400;
+}
+
+Em {
+  Color: var(--gold);
+  Font-style: normal;
+}
