@@ -8,39 +8,38 @@
   --forest: #263d35;
   --line: rgba(242, 240, 233, 0.18);
 }
-•	{
-  Box-sizing: border-box;
-  Margin: 0;
-  Padding: 0;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-Html {
-  Scroll-behavior: smooth;
-  Scroll-padding-top: 5rem;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
-Body {
-  Background: var(--slate);
-  Color: var(--cream);
-  Font-family: Georgia, “Times New Roman”, serif;
-  Line-height: 1.65;
+body {
+  background: var(--slate);
+  color: var(--cream);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
 }
-Img {
-  Display: block;
-  Max-width: 100%;
+img {
+  display: block;
+  max-width: 100%;
 }
-A {
-  Color: inherit;
-  Text-decoration: none;
+a {
+  color: inherit;
+  text-decoration: none;
 }
-P {
-  Margin-bottom: 1rem;
+p {
+  margin-bottom: 1rem;
 }
-H1,
-H2,
-H3 {
-  Font-weight: 400;
+h1,
+h2,
+h3 {
+  font-weight: 400;
 }
-
-Em {
-  Color: var(--gold);
-  Font-style: normal;
+em {
+  color: var(--gold);
+  font-style: normal;
 }
