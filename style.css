@@ -136,5 +136,77 @@ Label:focus-visible {
 .navigation a:hover {
   Color: var(--gold);
 }
+.menu-toggle:checked ~ .navigation {
+  Display: block;
+}
+.menu-toggle:checked + .menu-button span:nth-child(1) {
+  Transform: translateY(7px) rotate(45deg);
+}
 
+.menu-toggle:checked + .menu-button span:nth-child(2) {
+  Opacity: 0;
+}
 
+.menu-toggle:checked + .menu-button span:nth-child(3) {
+  Transform: translateY(-7px) rotate(-45deg);
+}
+
+.hero {
+  Position: relative;
+  Min-height: 34rem;
+
+  Display: flex;
+  Align-items: center;
+
+  Padding: 5rem 1.5rem 6rem;
+
+  Background:
+    Linear-gradient(
+      90deg,
+      Rgba(23, 29, 43, 0.92),
+      Rgba(23, 29, 43, 0.45)
+    ),
+    Linear-gradient(
+      0deg,
+      Rgba(23, 29, 43, 0.8),
+      Transparent 55%
+    ),
+    url(https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2000&q=90)
+    center / cover;
+}
+
+.hero-content {
+  Width: min(100%, 1200px);
+  Margin: 0 auto;
+}
+
+.eyebrow {
+  Margin-bottom: 1rem;
+
+  Color: var(--gold);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.65rem;
+  Font-weight: 700;
+  Letter-spacing: 0.18em;
+  Text-transform: uppercase;
+}
+
+.hero h1 {
+  Max-width: 12ch;
+  Margin-bottom: 1.25rem;
+
+  Font-size: clamp(3.25rem, 12vw, 6.5rem);
+  Line-height: 0.95;
+  Letter-spacing: -0.055em;
+}
+
+.hero h1 span {
+  Color: var(--gold);
+}
+
+.hero-description {
+  Max-width: 32rem;
+  Margin-bottom: 2rem;
+  Color: var(--muted);
+}
