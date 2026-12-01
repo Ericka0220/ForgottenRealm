@@ -267,3 +267,47 @@ Label:focus-visible {
   Font-size: 0.55rem;
   Letter-spacing: 0.12em;
 }
+.prophecy {
+  Display: flex;
+  Align-items: center;
+  Justify-content: center;
+  Gap: 0.75rem;
+
+  Padding: 1.5rem 1rem;
+
+  Background: var(--charcoal);
+  Text-align: center;
+}
+
+.prophecy p {
+  Margin: 0;
+  Font-size: 1rem;
+  Font-style: italic;
+}
+
+.prophecy span {
+  Color: var(--gold);
+}
+.section-padding {
+  Padding: 4rem 1.25rem;
+}
+
+.section-heading h2,
+.history-content h2,
+.showcase-content h2,
+.contact-content h2 {
+  Margin-bottom: 1.25rem;
+
+  Font-size: clamp(2.2rem, 8vw, 3.5rem);
+  Line-height: 1.05;
+  Letter-spacing: -0.04em;
+}
+
+.centered {
+  Text-align: center;
+}
+
+.intro-text {
+  Max-width: 42rem;
+  Color: var(--muted);
+}
