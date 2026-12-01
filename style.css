@@ -43,3 +43,46 @@ em {
   color: var(--gold);
   font-style: normal;
 }
+A:focus-visible,
+Button:focus-visible,
+Input:focus-visible,
+Textarea:focus-visible,
+Label:focus-visible {
+  Outline: 3px solid var(--gold);
+  Outline-offset: 4px;
+}
+.site-header {
+  Position: relative;
+  z-index: 10;
+  background: var(--midnight);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  Width: min(100% - 2rem, 1200px);
+  Min-height: 4.5rem;
+  Margin: 0 auto;
+
+  Display: flex;
+  Align-items: center;
+  Justify-content: space-between;
+  Gap: 1rem;
+}
+
+.logo {
+  Display: inline-flex;
+  Align-items: center;
+  Gap: 0.55rem;
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.72rem;
+  Font-weight: 700;
+  Letter-spacing: 0.12em;
+}
+
+.logo-symbol {
+  Color: var(--gold);
+  Font-size: 1.3rem;
+}
+
+
