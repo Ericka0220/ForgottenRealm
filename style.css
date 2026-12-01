@@ -403,3 +403,194 @@ Label:focus-visible {
 .history-content .button {
   Margin-top: 0.5rem;
 }
+.features {
+  Background: var(--midnight);
+}
+
+.feature-grid {
+  Display: grid;
+  Grid-template-columns: 1fr;
+  Gap: 1.5rem;
+
+  Margin-top: 2.5rem;
+}
+
+.feature-card {
+  Padding: 1.5rem;
+  Border-top: 1px solid var(--gold);
+}
+
+.feature-number {
+  Display: block;
+  Margin-bottom: 1.25rem;
+
+  Color: var(--gold);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.65rem;
+  Letter-spacing: 0.12em;
+}
+
+.feature-card h3 {
+  Margin-bottom: 0.6rem;
+  Font-size: 1.35rem;
+}
+
+.feature-card p {
+  Color: var(--muted);
+  Font-size: 0.9rem;
+}
+
+.showcase-content {
+  Background: var(--forest);
+}
+.creatures {
+  Background: var(--charcoal);
+}
+
+.creature-grid {
+  Display: grid;
+  Grid-template-columns: 1fr;
+  Gap: 1rem;
+
+  Margin-top: 2.5rem;
+}
+
+.creature-card {
+  Background: var(--midnight);
+  Border: 1px solid var(--line);
+}
+
+.creature-card img {
+  Width: 100%;
+  Height: 15rem;
+  Object-fit: cover;
+}
+
+.creature-info {
+  Padding: 1.25rem;
+}
+
+.creature-info span {
+  Color: var(--gold);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.58rem;
+  Letter-spacing: 0.1em;
+}
+
+.creature-info h3 {
+  Margin: 0.5rem 0;
+  Font-size: 1.4rem;
+}
+
+.creature-info p {
+  Margin-bottom: 0;
+  Color: var(--muted);
+  Font-size: 0.85rem;
+}
+.callout {
+  Padding: 4.5rem 1.25rem;
+
+  Background:
+    Linear-gradient(
+      Rgba(23, 29, 43, 0.86),
+      Rgba(23, 29, 43, 0.9)
+    ),
+    url(https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85)
+    center / cover;
+
+  text-align: center;
+}
+
+.callout h2 {
+  Margin-bottom: 1rem;
+
+  Font-size: clamp(2.5rem, 9vw, 4.5rem);
+  Line-height: 1;
+}
+
+.callout > p:not(.eyebrow) {
+  Color: var(--muted);
+}
+
+.callout .button {
+  Margin-top: 1rem;
+}
+.contact-section {
+  Display: grid;
+  Grid-template-columns: 1fr;
+  Gap: 2.5rem;
+
+  Background: var(--slate);
+}
+
+.contact-details {
+  Display: grid;
+  Gap: 1rem;
+  Margin-top: 2rem;
+}
+
+.contact-details p {
+  Margin: 0;
+  Color: var(--muted);
+  Font-size: 0.85rem;
+}
+
+.contact-details span {
+  Color: var(--gold);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.6rem;
+  Letter-spacing: 0.12em;
+}
+
+.contact-form {
+  Display: flex;
+  Flex-direction: column;
+  Gap: 0.6rem;
+
+  Padding: 1.5rem;
+  Background: var(--charcoal);
+}
+.contact-form label {
+  Margin-top: 0.5rem;
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.68rem;
+  Letter-spacing: 0.06em;
+}
+
+.contact-form input,
+.contact-form textarea {
+  Width: 100%;
+  Padding: 0.85rem;
+
+  Border: 1px solid var(--line);
+  Border-radius: 0;
+
+  Background: var(--midnight);
+  Color: var(--cream);
+
+  Font: inherit;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  Color: #9299a3;
+}
+
+.contact-form textarea {
+  Resize: vertical;
+}
+
+.contact-form button {
+  Align-self: flex-start;
+  Margin-top: 0.75rem;
+}
+
+.form-note {
+  Margin: 0.25rem 0 0;
+  Color: var(--muted);
+  Font-size: 0.7rem;
+}
