@@ -206,48 +206,48 @@ Label:focus-visible {
 }
 
 .hero-description {
-  Max-width: 32rem;
-  Margin-bottom: 2rem;
-  Color: var(--muted);
+  max-width: 32rem;
+  margin-bottom: 2rem;
+  color: var(--muted);
 }
 .button {
-  Display: inline-flex;
-  Min-height: 2.9rem;
+  display: inline-flex;
+  min-height: 2.9rem;
 
-  Align-items: center;
-  Justify-content: center;
-  Gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
 
-  Padding: 0.75rem 1.2rem;
-  Border: 1px solid transparent;
+  padding: 0.75rem 1.2rem;
+  border: 1px solid transparent;
 
-  Font-family: Arial, Helvetica, sans-serif;
-  Font-size: 0.7rem;
-  Font-weight: 700;
-  Letter-spacing: 0.08em;
-  Text-transform: uppercase;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 
   Cursor: pointer;
   Transition: 0.2s ease;
 }
 
 .button-light {
-  Background: var(--cream);
-  Color: var(--midnight);
+  background: var(--cream);
+  color: var(--midnight);
 }
 
 .button-light:hover {
-  Background: var(--gold);
+  background: var(--gold);
 }
 
 .button-outline {
-  Border-color: var(--gold);
-  Color: var(--cream);
+  border-color: var(--gold);
+  color: var(--cream);
 }
 
 .button-outline:hover {
-  Background: var(--gold);
-  Color: var(--midnight);
+  background: var(--gold);
+  color: var(--midnight);
 }
 
 .hero-caption {
@@ -261,53 +261,97 @@ Label:focus-visible {
   Justify-content: space-between;
   Gap: 0.5rem;
 
-  Color: var(--muted);
+  color: var(--muted);
 
-  Font-family: Arial, Helvetica, sans-serif;
-  Font-size: 0.55rem;
-  Letter-spacing: 0.12em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.55rem;
+  letter-spacing: 0.12em;
 }
 .prophecy {
-  Display: flex;
-  Align-items: center;
-  Justify-content: center;
-  Gap: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
 
-  Padding: 1.5rem 1rem;
+  padding: 1.5rem 1rem;
 
-  Background: var(--charcoal);
-  Text-align: center;
+  background: var(--charcoal);
+  text-align: center;
 }
 
 .prophecy p {
-  Margin: 0;
-  Font-size: 1rem;
-  Font-style: italic;
+  margin: 0;
+  font-size: 1rem;
+  font-style: italic;
 }
 
 .prophecy span {
-  Color: var(--gold);
+  color: var(--gold);
 }
 .section-padding {
-  Padding: 4rem 1.25rem;
+  padding: 4rem 1.25rem;
 }
 
 .section-heading h2,
 .history-content h2,
 .showcase-content h2,
 .contact-content h2 {
-  Margin-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
 
-  Font-size: clamp(2.2rem, 8vw, 3.5rem);
-  Line-height: 1.05;
-  Letter-spacing: -0.04em;
+  font-size: clamp(2.2rem, 8vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
 }
 
 .centered {
-  Text-align: center;
+  text-align: center;
 }
 
 .intro-text {
-  Max-width: 42rem;
+  max-width: 42rem;
+  color: var(--muted);
+}
+.kingdom {
+  Background: var(--slate);
+}
+
+.realm-grid {
+  Display: grid;
+  Grid-template-columns: 1fr;
+  Gap: 1rem;
+
+  Margin-top: 2.5rem;
+}
+
+.realm-card {
+  Padding: 1.5rem;
+
+  Background: rgba(23, 29, 43, 0.28);
+  Border: 1px solid var(--line);
+}
+
+.realm-icon {
+  Margin-bottom: 1rem;
+  Color: var(--gold);
+  Font-size: 2rem;
+}
+
+.realm-card h3 {
+  Margin-bottom: 0.6rem;
+  Font-size: 1.35rem;
+}
+
+.realm-card p {
   Color: var(--muted);
+  Font-size: 0.9rem;
+}
+
+.text-link {
+  Display: inline-block;
+  Margin-top: 0.5rem;
+
+  Color: var(--gold);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.68rem;
 }
