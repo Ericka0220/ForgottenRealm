@@ -355,3 +355,51 @@ Label:focus-visible {
   Font-family: Arial, Helvetica, sans-serif;
   Font-size: 0.68rem;
 }
+.split-section {
+  Display: grid;
+  Grid-template-columns: 1fr;
+}
+
+.history-image,
+.showcase-image {
+  Position: relative;
+  Min-height: 18rem;
+  Overflow: hidden;
+}
+
+.history-image img,
+.showcase-image img {
+  Width: 100%;
+  Height: 100%;
+  Min-height: 18rem;
+  Object-fit: cover;
+}
+
+.image-label {
+  Position: absolute;
+  Bottom: 1rem;
+  Left: 1rem;
+
+  Padding: 0.4rem 0.65rem;
+
+  Background: rgba(23, 29, 43, 0.8);
+  Color: var(--cream);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.58rem;
+  Letter-spacing: 0.12em;
+}
+
+.history-content {
+  Background: var(--charcoal);
+}
+
+.history-content p:not(.eyebrow),
+.showcase-content p:not(.eyebrow),
+.contact-content > p:not(.eyebrow) {
+  Color: var(--muted);
+}
+
+.history-content .button {
+  Margin-top: 0.5rem;
+}
