@@ -111,5 +111,30 @@ Label:focus-visible {
 
   Transition: 0.2s ease;
 }
+.navigation {
+  Position: absolute;
+  Top: 100%;
+  Left: 0;
+  Right: 0;
+
+  Display: none;
+  Padding: 1rem;
+
+  Background: var(--midnight);
+  Border-top: 1px solid var(--line);
+}
+
+.navigation a {
+  Display: block;
+  Padding: 0.85rem;
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.75rem;
+  Letter-spacing: 0.06em;
+}
+
+.navigation a:hover {
+  Color: var(--gold);
+}
 
 
