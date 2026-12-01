@@ -360,14 +360,24 @@ Label:focus-visible {
   Grid-template-columns: 1fr;
 }
 
-.history-image,
+.history-image{
+  Position: relative;
+  Min-height: 18rem;
+  Overflow: hidden;
+}
+
 .showcase-image {
   Position: relative;
   Min-height: 18rem;
   Overflow: hidden;
 }
 
-.history-image img,
+.history-image img {
+  Width: 100%;
+  Height: 100%;
+  Min-height: 18rem;
+  Object-fit: cover;
+}
 .showcase-image img {
   Width: 100%;
   Height: 100%;
