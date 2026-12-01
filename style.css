@@ -84,5 +84,32 @@ Label:focus-visible {
   Color: var(--gold);
   Font-size: 1.3rem;
 }
+.menu-toggle {
+  Position: absolute;
+  Opacity: 0;
+  Pointer-events: none;
+}
+
+.menu-button {
+  Width: 2.75rem;
+  Height: 2.75rem;
+
+  Display: flex;
+  Flex-direction: column;
+  Justify-content: center;
+  Align-items: center;
+  Gap: 5px;
+
+  Border: 1px solid var(--line);
+  Cursor: pointer;
+}
+
+.menu-button span {
+  Width: 1.2rem;
+  Height: 2px;
+  Background: var(--cream);
+
+  Transition: 0.2s ease;
+}
 
 
