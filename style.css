@@ -210,3 +210,60 @@ Label:focus-visible {
   Margin-bottom: 2rem;
   Color: var(--muted);
 }
+.button {
+  Display: inline-flex;
+  Min-height: 2.9rem;
+
+  Align-items: center;
+  Justify-content: center;
+  Gap: 1.5rem;
+
+  Padding: 0.75rem 1.2rem;
+  Border: 1px solid transparent;
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.7rem;
+  Font-weight: 700;
+  Letter-spacing: 0.08em;
+  Text-transform: uppercase;
+
+  Cursor: pointer;
+  Transition: 0.2s ease;
+}
+
+.button-light {
+  Background: var(--cream);
+  Color: var(--midnight);
+}
+
+.button-light:hover {
+  Background: var(--gold);
+}
+
+.button-outline {
+  Border-color: var(--gold);
+  Color: var(--cream);
+}
+
+.button-outline:hover {
+  Background: var(--gold);
+  Color: var(--midnight);
+}
+
+.hero-caption {
+  Position: absolute;
+  Right: 1.5rem;
+  Bottom: 1.5rem;
+  Left: 1.5rem;
+
+  Display: flex;
+  Flex-wrap: wrap;
+  Justify-content: space-between;
+  Gap: 0.5rem;
+
+  Color: var(--muted);
+
+  Font-family: Arial, Helvetica, sans-serif;
+  Font-size: 0.55rem;
+  Letter-spacing: 0.12em;
+}
