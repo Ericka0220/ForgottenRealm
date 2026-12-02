@@ -287,32 +287,34 @@
 
       </div>
     </section>
-    <section class="video-section">
-      <div class="video-placeholder">
-      <img
-            src="https://cdn.pixabay.com/video/2023/01/20/147213-791344461_large.mp4"
-            alt="A mysterious woodland">
-    <button class="play-button" aria-label="Play video">  ▶ </button>
+   <section class="video-section">
+  <div class="video-placeholder">
+    <video id="realmVideo" preload="metadata">
+      <source src="https://cdn.pixabay.com/video/2023/01/20/147213-791344461_large.mp4" type="video/mp4">
+    </video>
+
+    <button
+      class="play-button"
+      aria-label="Play video"
+      onclick="document.getElementById('realmVideo').play(); this.style.display='none';">
+      ▶
+    </button>
   </div>
+
   <div class="video-text">
     <h2>Discover the Forgotten Realm</h2>
     <p>Explore ancient lands and uncover forgotten magic.</p>
   </div>
-
 </section>
-
     
     <section class="creatures section-padding" id="creatures">
 
       <div class="section-heading centered">
 
-        <p class="eyebrow">
-          Beings of myth and shadow
-        </p>
+        <p class="eyebrow"> Beings of myth and shadow</p>
 
         <h2>
-          Legends that<br>
-          <em>walk among us</em>
+          Legends that<br><em>walk among us</em>
         </h2>
 
       </div>
