@@ -359,15 +359,26 @@ Label:focus-visible {
   Display: grid;
   Grid-template-columns: 1fr;
 }
+  
+.history-image {
+  Position: relative;
+  Min-height: 18rem;
+  Overflow: hidden;
+}
 
-.history-image,
 .showcase-image {
   Position: relative;
   Min-height: 18rem;
   Overflow: hidden;
 }
 
-.history-image img,
+.history-image img {
+  Width: 100%;
+  Height: 100%;
+  Min-height: 18rem;
+  Object-fit: cover;
+}
+
 .showcase-image img {
   Width: 100%;
   Height: 100%;
