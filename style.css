@@ -747,9 +747,34 @@ font-size: 0.6rem;
   .realm-gallery {
     padding: 60px 10%;
   }
-
   .gallery-images img {
     width: 300px;
     height: 260px;
+  }
+}
+.gallery-arrows {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+.gallery-arrows a {
+  font-size: 24px;
+  color: #f1f3f5;
+  cursor: pointer;
+}
+.gallery-images {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+.gallery-images img {
+  flex: 0 0 220px;
+  scroll-snap-align: start;
+}
+@media (min-width: 1200px) {
+  .gallery-images img {
+    flex-basis: 300px;
   }
 }
