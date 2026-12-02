@@ -671,12 +671,12 @@ font-size: 0.6rem;
   flex-direction: column;
   gap: 20px;
   padding: 30px 20px;
-  background: #343e49;
+  background-color: var(--slate);
 }
 
 .video-placeholder {
   min-height: 220px;
-  background: #505b68;
+  background: var(--charcoal);
   display: grid;
   place-items: center;
   position: relative;
@@ -706,7 +706,7 @@ font-size: 0.6rem;
 
 .realm-gallery {
   padding: 30px 20px;
-  background: #343e49;
+  background: var(--slate);
 }
 
 .gallery-images {
@@ -725,7 +725,7 @@ font-size: 0.6rem;
 }
 
 .video-text {
-  color: #fff;
+  color: var(--cream);
 }
 
 @media (min-width: 1200px) {
@@ -759,7 +759,7 @@ font-size: 0.6rem;
 }
 .gallery-arrows a {
   font-size: 24px;
-  color: #f1f3f5;
+  color: var(--cream);
   cursor: pointer;
 }
 .gallery-images {
