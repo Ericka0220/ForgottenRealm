@@ -359,6 +359,13 @@ Label:focus-visible {
   Display: grid;
   Grid-template-columns: 1fr;
 }
+  
+.history-image {
+  Position: relative;
+  Min-height: 18rem;
+  Overflow: hidden;
+}
+
 
 .history-image{
   Position: relative;
