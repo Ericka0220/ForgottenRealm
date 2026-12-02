@@ -366,6 +366,13 @@ Label:focus-visible {
   Overflow: hidden;
 }
 
+
+.history-image{
+  Position: relative;
+  Min-height: 18rem;
+  Overflow: hidden;
+}
+
 .showcase-image {
   Position: relative;
   Min-height: 18rem;
@@ -378,7 +385,6 @@ Label:focus-visible {
   Min-height: 18rem;
   Object-fit: cover;
 }
-
 .showcase-image img {
   Width: 100%;
   Height: 100%;
