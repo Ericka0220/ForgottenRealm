@@ -638,4 +638,31 @@ color: var(--muted);
 font-family: Arial, Helvetica, sans-serif;
 font-size: 0.6rem;
 }
-
+@media (max-width: 767px) {
+  .split-section,
+  .video-section,
+  .image-callout,
+  .callout {
+    flex-direction: column;
+  }
+  .realm-grid,
+  .feature-grid,
+  .creature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 767px) {
+  .gallery-images {
+    display: flex;
+    overflow-x: auto;
+  }
+  .gallery-images img {
+    flex: 0 0 220px;
+  }
+}
+@media (max-width: 767px) {
+  .contact-content {
+    display: flex;
+    flex-direction: column;
+  }
+}
