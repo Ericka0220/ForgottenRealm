@@ -415,85 +415,84 @@
     <img id="gallery-last" src="https://cdn.pixabay.com/photo/2018/06/09/17/25/trees-3464777_1280.jpg" alt="The moonlit lake">
   </div>
 </section>
+<section class="contact-section" id="contact">
 
- 
-    <section class="contact-section section-padding" id="contact">
+  <div class="map">
+    <div class="marker" aria-hidden="true">
+      <div class="marker-inner"></div>
+    </div>
+  </div>
 
-      <div class="contact-content">
+  <div class="container">
 
-        <p class="eyebrow">
-          Send a message across the realms
-        </p>
+    <div class="contact-content">
+      <p class="eyebrow">Send a message across the realms</p>
 
-        <h2>
-          Have a tale<br>
-          of your <em>own?</em>
-        </h2>
+      <h2>Have a tale<br>of your <em>own?</em></h2>
 
-        <p>
-          Questions, ideas, or stories from your travels?
-          Leave a message for the keepers of the Forgotten Realm.
-        </p>
+      <p>
+        Questions, ideas, or stories from your travels?
+        Leave a message for the keepers of the Forgotten Realm.
+      </p>
+    </div>
 
-        <div class="contact-details">
+    <form class="contact-form" action="#" method="post">
 
-          <p>
-            <span>THE KEEPERS</span><br>
-            Old Kingdom · Forgotten World
-          </p>
+      <h3>Contact the Keepers</h3>
+      <p>Send a message across the realms.</p>
 
-          <p>
-            <span>RAVEN POST</span><br>
-            keeper@forgottenrealm.example
-          </p>
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name"
+        placeholder="Enter your name">
 
-        </div>
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email"
+        placeholder="name@example.com">
+
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="4"
+        placeholder="Write your message..."></textarea>
+
+      <button type="submit" class="button button-light">
+        Send your message →
+      </button>
+
+      <p class="form-note">
+        This demonstration form does not send messages.
+      </p>
+
+    </form>
+
+    <div class="contact-info">
+
+      <div class="details">
+        <h3>Visit the Realm</h3>
+        <p>Old Kingdom<br>Forgotten World</p>
       </div>
-      <form class="contact-form" action="#" method="post">
 
-        <label for="name">Your name</label>
-        <input
-          type="text"
-          id="name"
-          name="name"
-          placeholder="Enter your name">
+      <div class="details">
+        <h3>Raven Post</h3>
+        <a href="mailto:keeper@forgottenrealm.example">
+          keeper@forgottenrealm.example
+        </a>
+      </div>
 
-        <label for="email">Your email</label>
-        <input
-          type="email"
-          id="email"
-          name="email"
-          placeholder="name@example.com">
+    </div>
 
-        <label for="message">Your message</label>
-        <textarea
-          id="message"
-          name="message"
-          rows="4"
-          placeholder="Write your message…"></textarea>
+    <div class="footer-logo">
+      <img src="./Asset 2.svg" alt="Forgotten Realm logo" width="100">
+    </div>
 
-        <button type="submit" class="button button-light">
-          Send your message →
-        </button>
+  </div>
+</section>
 
-        <p class="form-note">
-          This demonstration form does not send messages.
-        </p>
+</main>
 
-      </form>
-    </section>
-
-  </main>
-
- <footer class="site-footer">
- <a href="#home" class="logo">
- <span class="logo-symbol">✦</span>  THE FORGOTTEN REALM </a>
- <p>Somewhere between myth and memory.</p>
-<a href="#home" class="back-to-top">Back to top ↑</a>
- <small> © 2026 The Forgotten Realm · A fictional fantasy world </small>
- </footer>
+<footer class="site-footer">
+  <p>Somewhere between myth and memory.</p>
+  <a href="#home" class="back-to-top">Back to top ↑</a>
+  <small>© 2026 The Forgotten Realm · A fictional fantasy world</small>
+</footer>
 
 </body>
-
-
 </html>

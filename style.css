@@ -535,11 +535,45 @@ Label:focus-visible {
   Margin-top: 1rem;
 }
 .contact-section {
-  Display: grid;
-  Grid-template-columns: 1fr;
-  Gap: 2.5rem;
+  display: block;
+  background: var(--slate);
+  padding: 0;
+}
+.map {
+  height: 230px;
+  width: 100%;
+  position: relative;
+  background-image: url("./Asset 1.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.marker {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
 
-  Background: var(--slate);
+.marker-inner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--cream);
+}
+.contact-section .container {
+  max-width: 900px;
+  margin: -65px auto 0;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
 }
 
 .contact-details {
@@ -569,6 +603,38 @@ Label:focus-visible {
 
   Padding: 1.5rem;
   Background: var(--charcoal);
+}
+.contact-form {
+  margin-top: 1.5rem;
+  background: var(--charcoal);
+  padding: 1.5rem;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.contact-info h3 {
+  color: var(--gold);
+  font-size: 0.8rem;
+}
+
+.contact-info p,
+.contact-info a {
+  color: var(--cream);
+  font-size: 0.8rem;
+}
+
+/* FOOTER LOGO */
+.footer-logo {
+  margin-top: 2rem;
+}
+
+.footer-logo img {
+  width: 100px;
+  height: auto;
 }
 .contact-form label {
   Margin-top: 0.5rem;
@@ -854,4 +920,31 @@ font-size: 0.6rem;
   .history-image img {
     height: 300px;
   }
+
+  .map {
+    height: 350px;
+  }
+
+  .contact-section .container {
+    margin-top: -120px;
+    padding: 30px;
+  }
+
+  .contact-form {
+    max-width: 450px;
+    margin-left: auto;
+    margin-top: -180px;
+    position: relative;
+  }
+
+  .contact-content {
+    max-width: 350px;
+  }
+
+  .contact-info {
+    flex-direction: row;
+    gap: 5rem;
+    margin-top: 2rem;
+  }
 }
+  
