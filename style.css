@@ -573,9 +573,7 @@ Label:focus-visible {
   margin: -65px auto 0;
   padding: 20px;
   position: relative;
-  z-index: 1;
 }
-
 .contact-details {
   Display: grid;
   Gap: 1rem;
@@ -626,10 +624,9 @@ Label:focus-visible {
   color: var(--cream);
   font-size: 0.8rem;
 }
-
-/* FOOTER LOGO */
 .footer-logo {
   margin-top: 2rem;
+  flex-direction: row;
 }
 
 .footer-logo img {
@@ -880,7 +877,11 @@ font-size: 0.6rem;
   padding: 40px 25px;
   gap: 25px;
 }
-
+.showcase.split-section2 {
+  display: flex;
+  padding: 40px 25px;
+  gap: 50px;
+}
 .history-content {
   order: 1;
 }
@@ -947,4 +948,9 @@ font-size: 0.6rem;
     margin-top: 2rem;
   }
 }
-  
+.details {
+  display: flex;
+  flex-direction:row; 
+  gap: 15px;
+  margin-top: 20px;
+}
